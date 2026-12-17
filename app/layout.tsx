@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Clim & Co — Climatisation et pompe à chaleur en Dordogne",
+  title: "Clim & Co — Climatisation et pompe à chaleur à Aix-en-Provence",
   description:
-    "Pose, entretien et dépannage de climatisation réversible et de pompes à chaleur à Bergerac et dans toute la Dordogne. Devis gratuit.",
+    "Pose, entretien et dépannage de climatisation réversible et de pompes à chaleur à Aix-en-Provence et dans le pays d'Aix. Devis gratuit.",
   icons: { icon: "/favicon.svg" },
 };
 

@@ -13,7 +13,7 @@ function nextVisit() {
   return d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
 }
 
-const near = ["33", "47", "46", "19", "16", "87"];
+const near = ["84", "83", "04", "30"];
 
 export function ZoneChecker() {
   const [cp, setCp] = useState("");
@@ -23,11 +23,11 @@ export function ZoneChecker() {
     e.preventDefault();
     const v = cp.trim();
     if (!/^\d{5}$/.test(v)) {
-      setRes({ ok: false, title: "Code postal à 5 chiffres", text: "Exemple : 24100 pour Bergerac." });
+      setRes({ ok: false, title: "Code postal à 5 chiffres", text: "Exemple : 13100 pour Aix-en-Provence." });
       return;
     }
     window.dispatchEvent(new CustomEvent("cp-checked", { detail: v }));
-    if (v.startsWith("24")) {
+    if (v.startsWith("13")) {
       const town = zones[v];
       setRes({
         ok: true,
@@ -37,7 +37,7 @@ export function ZoneChecker() {
     } else if (near.includes(v.slice(0, 2))) {
       setRes({ ok: false, title: "Juste à côté de notre zone", text: "Appelez-nous, on voit ensemble si on peut passer." });
     } else {
-      setRes({ ok: false, title: "Hors de notre zone", text: "On intervient dans toute la Dordogne (24)." });
+      setRes({ ok: false, title: "Hors de notre zone", text: "On intervient dans tout le pays d'Aix et les Bouches-du-Rhône (13)." });
     }
   }
 
@@ -50,7 +50,7 @@ export function ZoneChecker() {
           id="cp"
           inputMode="numeric"
           maxLength={5}
-          placeholder="24100"
+          placeholder="13100"
           value={cp}
           onChange={(e) => setCp(e.target.value.replace(/\D/g, ""))}
           aria-label="Code postal"

@@ -2,7 +2,7 @@ import { Logo, Mascot, ServiceArt } from "@/components/Art";
 import { Estimator, QuoteForm, ZoneChecker } from "@/components/Interactive";
 import { BRAND, PHONE, PHONE_TEL, services, towns } from "@/components/data";
 
-const promises = ["Pose propre", "Devis gratuit", "Prix fixé à l'avance", "Clim réversible", "Artisans du Périgord"];
+const promises = ["Pose propre", "Devis gratuit", "Prix fixé à l'avance", "Clim réversible", "Artisans du pays d'Aix"];
 
 const faq = [
   { q: "Le devis est vraiment gratuit\u00a0?", a: "Oui. On passe, on mesure les pièces, on vous conseille la bonne puissance et on vous donne un prix clair. Sans engagement." },
@@ -37,7 +37,7 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-in">
           <div className="hero-copy">
-            <p className="kicker lime-t">Climatisation · Pompe à chaleur · Dordogne</p>
+            <p className="kicker lime-t">Climatisation · Pompe à chaleur · Aix-en-Provence</p>
             <h1>Trop chaud ? Trop froid ?<br /><span className="hl">On règle ça.</span></h1>
             <p className="lead">Pose, entretien et dépannage de clims et pompes à chaleur. Prix annoncé avant travaux, pose propre, à l'heure.</p>
             <p className="stars">✓ Devis gratuit <span>· clim réversible été comme hiver</span></p>
@@ -103,7 +103,7 @@ export default function Home() {
       <section className="sec zone" id="zone">
         <div className="wrap">
           <p className="kicker">Zone d'intervention</p>
-          <h2 className="big">Partout en <span className="hl blue-t">Dordogne.</span></h2>
+          <h2 className="big">Partout autour <span className="hl blue-t">d'Aix.</span></h2>
           <div className="towns">{towns.map((t) => <span key={t}>{t}</span>)}<span className="more">et alentours</span></div>
         </div>
       </section>
@@ -147,7 +147,7 @@ export default function Home() {
       <footer className="foot">
         <div className="wrap foot-in">
           <Logo light />
-          <p>Climatisation · Pompe à chaleur · Entretien<br />Bergerac et toute la Dordogne</p>
+          <p>Climatisation · Pompe à chaleur · Entretien<br />Aix-en-Provence et alentours</p>
           <p><a href={`tel:${PHONE_TEL}`}>{PHONE}</a></p>
           <small>Tarifs indicatifs TTC, à confirmer par devis. © {new Date().getFullYear()} {BRAND.full} · Site réalisé par haakyl.com</small>
         </div>
